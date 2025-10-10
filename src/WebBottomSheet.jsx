@@ -12,6 +12,7 @@ export class WebBottomSheet extends Component {
                 blocking={this.props.blocking}
                 scrollLocking={this.props.scrollLocking}
                 content={this.props.content}
+                marginTop={this.props.marginTop?.value}
             />
         );
     }

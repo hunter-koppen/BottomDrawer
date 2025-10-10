@@ -31,6 +31,7 @@ export class ReactBottomSheet extends Component {
     };
 
     render() {
+        const marginTop = this.props.marginTop && this.props.marginTop > 0 ? this.props.marginTop : undefined;
         return (
             <div>
                 <BottomSheet
@@ -41,6 +42,15 @@ export class ReactBottomSheet extends Component {
                     scrollLocking={this.props.scrollLocking}
                     initialFocusRef={false}
                     containerRef={this.containerRef}
+                    snapPoints={({ minHeight, maxHeight }) => {
+                        const newMaxHeight = marginTop ? maxHeight - marginTop : maxHeight;
+
+                        if (marginTop && minHeight > newMaxHeight) {
+                            minHeight = minHeight - marginTop;
+                        }
+
+                        return [minHeight, newMaxHeight];
+                    }}
                 >
                     {this.props.content}
                 </BottomSheet>

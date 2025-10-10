@@ -21,6 +21,11 @@
                 <caption>Scroll Locking</caption>
                 <description>iOS Safari, and some other mobile culprits, can be tricky if you're on a page that has scrolling overflow on document.body thus enabled by default, disable this if you want full control for scrolling behaviour</description>
             </property>
+            <property key="marginTop" type="expression" defaultValue="" required="false">
+                <caption>Margin Top</caption>
+                <description>Use this to influence the maximum height of the bottom sheet.</description>
+                <returnType type="Integer" />
+            </property>
             <property key="content" type="widgets" required="false">
                 <caption>Content</caption>
                 <description>Content inside the bottom sheet</description>
