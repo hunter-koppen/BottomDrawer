@@ -46,7 +46,7 @@ export class SpringBottomSheet extends Component {
                         const newMaxHeight = marginTop ? maxHeight - marginTop : maxHeight;
 
                         if (marginTop && minHeight > newMaxHeight) {
-                            minHeight = minHeight - marginTop;
+                            minHeight -= marginTop;
                         }
 
                         return [minHeight, newMaxHeight];
