@@ -1,0 +1,11 @@
+.bottomdrawer .mx-layoutgrid .mx-layoutgrid,
+.bottomdrawer .mx-layoutgrid .mx-layoutgrid-fluid,
+.bottomdrawer .mx-layoutgrid-fluid .mx-layoutgrid,
+.bottomdrawer .mx-layoutgrid-fluid .mx-layoutgrid-fluid {
+    padding: 0;
+}
+
+.bottomdrawer .mx-layoutgrid,
+.bottomdrawer .mx-layoutgrid-fluid {
+    padding: 4px 16px 16px 16px;
+}

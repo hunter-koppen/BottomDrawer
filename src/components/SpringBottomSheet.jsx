@@ -3,7 +3,7 @@ import React, { Component, createElement } from "react";
 import { BottomSheet } from "react-spring-bottom-sheet-container-ref";
 import "react-spring-bottom-sheet-container-ref/dist/style.css";
 
-export class ReactBottomSheet extends Component {
+export class SpringBottomSheet extends Component {
     containerRef = React.createRef();
     state = {
         open: false,
@@ -35,7 +35,7 @@ export class ReactBottomSheet extends Component {
         return (
             <div>
                 <BottomSheet
-                    className="webbottomsheet"
+                    className="bottomdrawer"
                     open={this.state.open}
                     onDismiss={this.onDismiss}
                     blocking={this.props.blocking}

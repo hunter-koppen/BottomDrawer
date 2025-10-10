@@ -1,6 +1,6 @@
 {
-  "name": "webbottomsheet",
-  "widgetName": "WebBottomSheet",
+  "name": "bottomdrawer",
+  "widgetName": "BottomDrawer",
   "version": "2.0.0",
   "description": "",
   "copyright": "Kobeon B.V. 2025",

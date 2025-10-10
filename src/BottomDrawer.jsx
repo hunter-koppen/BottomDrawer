@@ -1,13 +1,13 @@
 import { Component, createElement } from "react";
 
-import { ReactBottomSheet } from "./components/ReactBottomSheet";
+import { SpringBottomSheet } from "./components/SpringBottomSheet";
 
-import "./ui/WebBottomSheet.css";
+import "./ui/BottomDrawer.css";
 
-export class WebBottomSheet extends Component {
+export class BottomDrawer extends Component {
     render() {
         return (
-            <ReactBottomSheet
+            <SpringBottomSheet
                 openBoolean={this.props.openBoolean}
                 blocking={this.props.blocking}
                 scrollLocking={this.props.scrollLocking}
